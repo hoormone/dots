@@ -3,10 +3,7 @@ echo " Gnome "
 sudo pacman -Sy gnome-shell gnome-tweaks gnome-extensions-app gnome-control-center gdm
 
 echo " Themes "
-git clone https://github.com/vinceliuice/Lavanda-gtk-theme.git
-cd Lavanda-gtk-theme
-./install.sh -t sea -c dark -l
-cd -
+sudo pacman -S adw-gtk-theme
 
 echo " Icons "
 git clone https://github.com/bikass/kora.git
