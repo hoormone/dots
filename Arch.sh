@@ -33,5 +33,5 @@ sudo pacman -S ttf-jetbrains-mono-nerd ttf-jigmo ttf-baekmuk noto-fonts-emoji
 sudo pacman -S btop mangohud loupe showtime decibels gnome-text-editor file-roller wine winetricks
 sudo pacman -S alacritty nemo firefox telegram-desktop discord spotify-launcher steam
 
-echo " Dependecies "
+echo " Dependencies "
 sudo pacman -S alsa-utils base-devel gst-libav gnome-browser-connector
